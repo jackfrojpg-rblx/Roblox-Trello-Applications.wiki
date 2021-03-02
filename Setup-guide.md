@@ -4,6 +4,8 @@
 
 **⚠ DISCALIMER: I take no responsibility whatsoever if anything happens to your Roblox/Trello account. You use this system at your own risk. I have not found any issues with it as long as you trust the people who you add to Team Create on your Roblox Place, as they will be able to access your Trello App Key and Token.**
 
+**⚠ NOTE: If you're stuck or need a visual explanation of part of a step, look for GIF in a sentence. It is a link: click the word GIF and it will show you a short video on how to do that part!**
+
 ---------------------------------
 
 Welcome to the official setup guide for jackfrojpg's Roblox-Trello Application Centre! It is strongly advised that you read this and follow it when setting up your system to avoid making mistakes and receiving simple errors. 
